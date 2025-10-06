@@ -25,6 +25,8 @@ dependencies = [
     "structlog==23.2.0",
     # Google Cloud Text-to-Speech
     "google-cloud-texttospeech==2.16.3",
+    # OpenAI Agents SDK
+    "openai-agents",
 ]
 
 [project.optional-dependencies]
